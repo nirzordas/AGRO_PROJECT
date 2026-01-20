@@ -1,0 +1,128 @@
+/* css/farmer_marketplace.css */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    margin: 0;
+    padding: 20px;
+}
+
+.marketplace-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* ---- Header & Back Button Styling ---- */
+.marketplace-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 20px;
+}
+
+.marketplace-header h2 {
+    margin: 0;
+    color: #2c3e50;
+    font-size: 24px;
+    margin-left: auto; /* Pushes header to center-right */
+    margin-right: auto;
+}
+
+.back-btn {
+    text-decoration: none;
+    color: #fff;
+    background-color: #e74c3c; /* Red color for back button */
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+}
+
+.back-btn i {
+    margin-right: 8px;
+}
+
+.back-btn:hover {
+    background-color: #c0392b;
+}
+
+/* ---- Grid Layout ---- */
+.crop-grid {
+    display: grid;
+    /* Auto-fit columns: makes it responsive automatically */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    padding: 10px;
+}
+
+/* ---- Crop Card Styling ---- */
+.crop-card {
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #eee;
+}
+
+.crop-card:hover {
+    transform: translateY(-5px); /* Slight lift effect on hover */
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.crop-image-container {
+    height: 180px;
+    overflow: hidden;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.crop-image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures image fills box without stretching */
+}
+
+.crop-details {
+    padding: 20px;
+    text-align: center;
+}
+
+.crop-details h3 {
+    margin: 0 0 15px 0;
+    color: #34495e;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.price-tag {
+    background-color: #27ae60; /* Green for price */
+    color: white;
+    padding: 8px 15px;
+    border-radius: 20px;
+    display: inline-block;
+    font-weight: bold;
+}
+
+.price-tag .currency {
+    font-size: 16px;
+    margin-right: 2px;
+}
+
+.price-tag .amount {
+    font-size: 22px;
+}
+
+.price-tag .unit {
+    font-size: 14px;
+    font-weight: normal;
+    opacity: 0.9;
+}
